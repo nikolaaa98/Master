@@ -1,0 +1,1403 @@
+{
+  "objects": [
+  {"name": "TE Nikola Tesla A", "type": "powerplant", "lat": 44.615, "lon": 20.182},
+  {"name": "TE Nikola Tesla B", "type": "powerplant", "lat": 44.622, "lon": 20.175},
+  {"name": "TE Kostolac A", "type": "powerplant", "lat": 44.730, "lon": 21.180},
+  {"name": "TE Kostolac B", "type": "powerplant", "lat": 44.735, "lon": 21.186},
+  {"name": "HE Đerdap I", "type": "powerplant", "lat": 44.672, "lon": 22.517},
+  {"name": "HE Đerdap II", "type": "powerplant", "lat": 44.285, "lon": 22.694},
+  {"name": "Železara Smederevo (HBIS Serbia)", "type": "factory", "lat": 44.606332, "lon": 20.970066},
+  {"name": "Fabrika železničkih vozila „Želvoz", "type": "factory", "lat": 44.66600676653752, "lon": 20.93560023427575},
+  {"name": "PKC Wiring System DOO", "type": "factory", "lat": 44.68580244384723, "lon": 20.95963434815983},
+  {"name": "Mayekawa SRB", "type": "factory", "lat": 44.68423381650374, "lon": 20.95413777449173},
+  {"name": "Tomi Trade d.o.o", "type": "factory", "lat": 44.68973784252748, "lon": 20.95180968225761},
+  {"name": "HW Engineering", "type": "factory", "lat": 44.67919531261063, "lon": 20.95511395790372},
+  {"name": "Grad Smederevo - Gradska uprava", "type": "municipality", "lat": 44.66676119167527, "lon": 20.926964759111886},
+  {"name": "Skupština grada Smedereva", "type": "municipality", "lat": 44.66679472686655, "lon": 20.92707749711254},
+  {"name": "Gradsko veće Smederevo", "type": "municipality", "lat": 44.6639, "lon": 20.9272},
+  {"name": "Uprava za trezor Smederevo", "type": "government", "lat": 44.66395764892493, "lon": 20.928844438344367},
+  {"name": "Katastar nepokretnosti Smederevo", "type": "government", "lat": 44.66635749985106, "lon": 20.93034429515114},
+  {"name": "Poreska uprava Smederevo", "type": "government", "lat": 44.6656288973501, "lon": 20.926896614814495},
+  {"name": "Policijska uprava Smederevo", "type": "police", "lat": 44.66608819320124, "lon": 20.927018771819487},
+  {"name": "Saobraćajna policija Smederevo", "type": "police", "lat": 44.673267021880044, "lon": 20.941891263779784},
+  {"name": "Vatrogasno-spasilačka jedinica Smederevo", "type": "fire_station", "lat": 44.673944905481804, "lon": 20.94272772830988},
+  {"name": "Osnovni sud u Smederevu", "type": "court", "lat": 44.66571322966812, "lon": 20.927589928851337},
+  {"name": "Viši sud u Smederevu", "type": "court", "lat": 44.66574188250818, "lon": 20.927335092615046},
+  {"name": "Prekršajni sud u Smederevu", "type": "court", "lat": 44.6669503489044, "lon": 20.927199552136799},
+  {"name": "Osnovno javno tužilaštvo Smederevo", "type": "prosecution", "lat": 44.66574951306946, "lon": 20.927474567479578},
+  {"name": "Dom zdravlja Smederevo", "type": "hospital", "lat": 44.66121102561468, "lon": 20.926297048436137},
+  {"name": "Zdravstveni centar Sveti Luka", "type": "hospital", "lat": 44.66049232936019, "lon": 20.924317799394736},
+  {"name": "Služba hitne pomoći Smederevo", "type": "ambulance", "lat": 44.661607849034, "lon": 20.92631820186555},
+  {"name": "Služba stomatoloske zastite", "type": "ambulance", "lat": 4.66695036724007, "lon": 20.925380389756103},
+  {"name": "Zavod za javno zdravlje Požarevac - odeljenje Smederevo", "type": "health", "lat": 44.660450617188815, "lon": 20.92499079223743},
+  {"name": "Predškolska ustanova Naša radost Smederevo", "type": "kindergarten", "lat": 44.66712438435922, "lon": 20.926350342106286},
+  {"name": "Osnovna škola Dositej Obradović", "type": "school", "lat": 44.65413407029212, "lon": 20.93324387408115},
+  {"name": "Osnovna škola Jovan Jovanović Zmaj", "type": "school", "lat": 44.66482329793796, "lon": 20.93718312004319},
+  {"name": "Osnovna škola Dimitrije Davidović", "type": "school", "lat": 44.667114077385556, "lon": 20.937477208763863},
+  {"name": "Osnovna škola Dr Jovan Cvijić", "type": "school", "lat": 44.66261472618117, "lon": 20.93307444536532},
+  {"name": "Osnovna škola Branko Radičević", "type": "school", "lat": 44.6452817250019, "lon": 20.9500195950243},
+  {"name": "Osnovna škola Branislav Nušić", "type": "school", "lat": 44.65769986929471, "lon": 20.931146321965873},
+  {"name": "Osnovna škola Sveti Sava", "type": "school", "lat": 44.641492689786304, "lon": 20.92888112780254},
+  {"name": "Gimnazija Smederevo", "type": "school", "lat": 44.66452973941895, "lon": 20.92900328282246},
+  {"name": "Tehnička škola Smederevo", "type": "school", "lat": 44.66598631534096, "lon": 20.930827423300850},
+  {"name": "Ekonomsko-trgovinska škola Smederevo", "type": "school", "lat": 44.65336601357906, "lon": 20.939306890764293},
+  {"name": "Tekstilno-tehnološka i poljoprivredna škola Despot Đurađ", "type": "school", "lat": 44.641388083143376, "lon": 20.945894919057512},
+  {"name": "Muzička škola Kosta Manojlović", "type": "school", "lat": 44.665155886593915, "lon": 20.934414594091404},
+  {"name": "Centar za kulturu Smederevo", "type": "culture", "lat": 44.66415267883189, "lon": 20.925342109808057},
+  {"name": "Muzej u Smederevu", "type": "museum", "lat": 44.66697489676286, "lon": 20.928444105566097},
+  {"name": "Gradska biblioteka Smederevo", "type": "library", "lat": 44.664110584168185, "lon": 20.9260888970354565},
+  {"name": "Smederevska tvrđava", "type": "fortress", "lat": 44.671262259012764, "lon": 20.9270},
+  {"name": "Karađorđev dud", "type": "landmark", "lat": 44.6650, "lon": 20.929752071180225},
+  {"name": "Sportski centar Smederevo", "type": "sports_center", "lat": 44.66078500238665, "lon": 20.9317920957731768},
+  {"name": "Sportski Aerodrom Smederevo", "type": "sports_center", "lat": 44.64478425760132, "lon": 20.96374197582816},
+  {"name": "Gradski stadion Smederevo", "type": "stadium", "lat": 44.6608293329859, "lon": 20.902565620908643},
+  {"name": "Hala sportova Smederevo", "type": "sports_hall", "lat": 44.66070568950503, "lon": 20.931905192072897},
+  {"name": "Gradski bazen Smederevo", "type": "pool", "lat": 44.66017750432713, "lon": 20.931314219058486},
+  {"name": "Autobuska stanica Smederevo", "type": "bus_station", "lat": 44.667014131243086, "lon": 20.92936394049406},
+  {"name": "Železnička stanica Smederevo", "type": "train_station", "lat": 44.66786069365835, "lon": 20.926715620142694},
+  {"name": "Železnička stanica Smederevo Požarevačka", "type": "train_station", "lat": 44.645274210306376, "lon": 20.95243080427574},
+  {"name": "Luka Smederevo", "type": "port", "lat": 44.668068114592266, "lon": 20.92292783352575},
+  {"name": "Pošta Smederevo 11300", "type": "post", "lat": 44.66457694754874, "lon": 20.926391911658232},
+  {"name": "Kvantaska pijaca Smederevo", "type": "market", "lat": 44.64778651007382, "lon": 20.933936663463047},
+  {"name": "Gradska pijaca Smederevo", "type": "market", "lat": 44.66304792566666, "lon": 20.9323336404939},
+  {"name": "Stop shop Smederevo", "type": "market", "lat": 44.67579667307551, "lon": 20.946359640494503},
+  {"name": "Gold park Smederevo", "type": "market", "lat": 44.64775306708316, "lon": 20.948705295180275},
+  {"name": "Danubius Shopping Center", "type": "market", "lat": 44.66478268055511, "lon": 20.92574805672136},
+  {"name": "Aman Plus", "type": "market", "lat": 44.667478929392935, "lon": 20.926355556631005},
+  {"name": "Dunavski kej Smederevo", "type": "park", "lat": 44.665138861458836, "lon": 20.915279725151116},
+  {"name": "Park Tri Heroja", "type": "park", "lat": 44.666671379224034, "lon": 20.92591472522905},
+  {"name": "Gradski park Smederevo", "type": "park", "lat": 44.665809862215795, "lon": 20.92934518278824}
+],
+
+"streets": [
+  {"street":"streets", "lat":0, "lon":0}
+,
+  {"street":"1. maja", "lat":44.6414787, "lon":20.9144691, "length": 420}
+,
+  {"street":"3 bresta", "lat":44.6609642, "lon":20.9090129, "length": 180}
+,
+  {"street":"4. jula", "lat":44.6453970, "lon":20.9464413, "length": 350}
+,
+  {"street":"7. jula", "lat":44.6516289, "lon":20.9277841, "length": 280}
+,
+  {"street":"8. marta", "lat":44.6539409, "lon":20.8618271, "length": 520}
+,
+  {"street":"14. oktobra", "lat":44.6326073, "lon":20.9633918, "length": 380}
+,
+  {"street":"16. oktobra", "lat":44.6570145, "lon":20.9369875, "length": 900}
+,
+  {"street":"17. oktobra", "lat":44.6633421, "lon":20.9302931, "length": 400}
+,
+  {"street":"22. decembra", "lat":44.6619930, "lon":20.9072610, "length": 450}
+,
+  {"street":"25. maja", "lat":44.6549285, "lon":20.8611482, "length": 680}
+,
+  {"street":"27. marta", "lat":44.6548047, "lon":20.9363055, "length": 310}
+,
+  {"street":"29. novembra", "lat":44.6312983, "lon":20.9676227, "length": 560}
+,
+  {"street":"Abelova", "lat":44.6594815, "lon":20.9158815, "length": 300}
+,
+  {"street":"Adama Bogosavljevića", "lat":44.6397717, "lon":20.9546752, "length": 180}
+,
+  {"street":"Alaska", "lat":44.6629342, "lon":20.9393475, "length": 220}
+,
+  {"street":"Aleksandra Đulejića", "lat":44.6398252, "lon":20.9244393, "length": 270}
+,
+  {"street":"Aleksandra Marovića Ace", "lat":44.6406226, "lon":20.9512066, "length": 195}
+,
+  {"street":"Aleksandra Matića", "lat":44.6465880, "lon":20.9515211, "length": 240}
+,
+  {"street":"Aleksandra Perića", "lat":44.6527872, "lon":20.9218348, "length": 185}
+,
+  {"street":"Alekse Dundića", "lat":44.6585936, "lon":20.9356308, "length": 320}
+,
+  {"street":"Alekse Šantića", "lat":44.6599880, "lon":20.9276011, "length": 280}
+,
+  {"street":"Ante Protića", "lat":44.6638041, "lon":20.9237277, "length": 210}
+,
+  {"street":"Aranđelovačka", "lat":44.6460168, "lon":20.9421986, "length": 390}
+,
+  {"street":"Arsenija Čarnojevića", "lat":44.6295440, "lon":20.9072996, "length": 450}
+,
+  {"street":"Avalska", "lat":44.6536243, "lon":20.9366314, "length": 340}
+,
+  {"street":"Bagremova", "lat":44.6523006, "lon":20.9024251, "length": 260}
+,
+  {"street":"Bahova", "lat":44.6586950, "lon":20.9004613, "length": 175}
+,
+  {"street":"Balkanska", "lat":44.6451119, "lon":20.9071672, "length": 580}
+,
+  {"street":"Balzakova", "lat":44.6366317, "lon":20.9502301, "length": 160}
+,
+  {"street":"Banatska", "lat":44.6483671, "lon":20.9243001, "length": 420}
+,
+  {"street":"Banatsko sokače", "lat":44.6473939, "lon":20.9225093, "length": 95}
+,
+  {"street":"Banjalučka", "lat":44.6521150, "lon":20.9435670, "length": 310}
+,
+  {"street":"Barska", "lat":44.6675093, "lon":20.9390840, "length": 245}
+,
+  {"street":"Ben Akibe", "lat":44.6398651, "lon":20.9179078, "length": 165}
+,
+  {"street":"Beogradski put", "lat":44.6558761, "lon":20.8618536, "length": 2800}
+,
+  {"street":"Bežanijska", "lat":44.6385160, "lon":20.9109718, "length": 380}
+,
+  {"street":"Bilećka", "lat":44.6563839, "lon":20.9280752, "length": 220}
+,
+  {"street":"Birčaninova", "lat":44.6511259, "lon":20.9284736, "length": 290}
+,
+  {"street":"Bistrička", "lat":44.6394982, "lon":20.9303338, "length": 210}
+,
+  {"street":"Bitoljska", "lat":44.6576933, "lon":20.8959132, "length": 360}
+,
+  {"street":"Blagoja Parovića", "lat":44.6336086, "lon":20.9581234, "length": 280}
+,
+  {"street":"Blagoja Radića", "lat":44.6380288, "lon":20.9486715, "length": 195}
+,
+  {"street":"Bledska", "lat":44.6546948, "lon":20.9345243, "length": 175}
+,
+  {"street":"Bokokotorska", "lat":44.6570490, "lon":20.9183822, "length": 320}
+,
+  {"street":"Bore Stankovića", "lat":44.6562087, "lon":20.9411011, "length": 265}
+,
+  {"street":"Bore Vukmirovića", "lat":44.6382819, "lon":20.9572145, "length": 800}
+,
+  {"street":"Borino sokače", "lat":44.6437265, "lon":20.8982270, "length": 85}
+,
+  {"street":"Borska", "lat":44.6319272, "lon":20.9110874, "length": 410}
+,
+  {"street":"Bose Cvetić", "lat":44.6394297, "lon":20.9091191, "length": 190}
+,
+  {"street":"Boška Buhe", "lat":44.6599865, "lon":20.9383772, "length": 255}
+,
+  {"street":"Botanička", "lat":44.6443830, "lon":20.9101641, "length": 180}
+,
+  {"street":"Božidara Vučkovića", "lat":44.6534708, "lon":20.9258752, "length": 210}
+,
+  {"street":"Božurska", "lat":44.6378686, "lon":20.9322824, "length": 165}
+,
+  {"street":"Braće Baruh", "lat":44.6548547, "lon":20.9376851, "length": 285}
+,
+  {"street":"Braće Grim", "lat":44.6481325, "lon":20.9432267, "length": 195}
+,
+  {"street":"Braće Jerković", "lat":44.6417938, "lon":20.9527058, "length": 240}
+,
+  {"street":"Braće Jugović", "lat":44.6522992, "lon":20.9013740, "length": 320}
+,
+  {"street":"Braće Miladinov", "lat":44.6334656, "lon":20.9569389, "length": 175}
+,
+  {"street":"Braničevska", "lat":44.6555616, "lon":20.8830870, "length": 680}
+,
+  {"street":"Branislava Đendića", "lat":44.6510543, "lon":20.9068678, "length": 225}
+,
+  {"street":"Branislava Nušića", "lat":44.6656518, "lon":20.9209950, "length": 340}
+,
+  {"street":"Branka Ćopića", "lat":44.6452888, "lon":20.9175859, "length": 280}
+,
+  {"street":"Branka Miljkovića", "lat":44.6545667, "lon":20.9190723, "length": 195}
+,
+  {"street":"Branka Radičevića", "lat":44.6651579, "lon":20.9298922, "length": 420}
+,
+  {"street":"Branka Ž. Jevremovića", "lat":44.6424922, "lon":20.9104008, "length": 210}
+,
+  {"street":"Branke Đukić", "lat":44.6408747, "lon":20.9133940, "length": 185}
+,
+  {"street":"Bratstva i jedinstva", "lat":44.6576658, "lon":20.8901806, "length": 890}
+,
+  {"street":"Brdska", "lat":44.6333422, "lon":20.9531277, "length": 245}
+,
+  {"street":"Brestovačka", "lat":44.6657742, "lon":20.9382531, "length": 310}
+,
+  {"street":"Breza", "lat":44.6548820, "lon":20.9193963, "length": 155}
+,
+  {"street":"Brnjačka", "lat":44.6365146, "lon":20.9483382, "length": 180}
+,
+  {"street":"Budvanska", "lat":44.6545148, "lon":20.8676218, "length": 420}
+,
+  {"street":"Bukuljska", "lat":44.6380569, "lon":20.9385173, "length": 265}
+,
+  {"street":"Buline vode", "lat":44.6506862, "lon":20.9450322, "length": 195}
+,
+  {"street":"Cankareva", "lat":44.6460436, "lon":20.9392395, "length": 230}
+,
+  {"street":"Cara Dušana", "lat":44.6290359, "lon":20.9580732, "length": 580}
+,
+  {"street":"Cara Lazara", "lat":44.6295233, "lon":20.9559305, "length": 520}
+,
+  {"street":"Cernička", "lat":44.6362916, "lon":20.9347206, "length": 290}
+,
+  {"street":"Cerska", "lat":44.6483974, "lon":20.9248833, "length": 210}
+,
+  {"street":"Cetinjska", "lat":44.6584209, "lon":20.9186530, "length": 340}
+,
+  {"street":"Crnogorska", "lat":44.6580275, "lon":20.8960238, "length": 450}
+,
+  {"street":"Crnotravska", "lat":44.6402920, "lon":20.9381883, "length": 185}
+,
+  {"street":"Crvene armije", "lat":44.6432850, "lon":20.951781, "length": 1700}
+,
+  {"street":"Cvećarska", "lat":44.6670502, "lon":20.9357512, "length": 175}
+,
+  {"street":"Ćir Antina", "lat":44.6587926, "lon":20.8983573, "length": 220}
+,
+  {"street":"Ćirila i Metodija", "lat":44.6418052, "lon":20.9154722, "length": 380}
+,
+  {"street":"Ćirilovačka", "lat":44.6409133, "lon":20.9081232, "length": 290}
+,
+  {"street":"Čačanska", "lat":44.6486540, "lon":20.9437251, "length": 310}
+,
+  {"street":"Čapajeva", "lat":44.6475146, "lon":20.9429717, "length": 245}
+,
+  {"street":"Čaplinova", "lat":44.6492510, "lon":20.9234634, "length": 165}
+,
+  {"street":"Čedomilja Mijatovića", "lat":44.6472873, "lon":20.9026747, "length": 280}
+,
+  {"street":"Čedomira Savića", "lat":44.6394004, "lon":20.9362024, "length": 210}
+,
+  {"street":"Čegarska", "lat":44.6465954, "lon":20.9211609, "length": 195}
+,
+  {"street":"Čehovljeva", "lat":44.6412814, "lon":20.9355105, "length": 175}
+,
+  {"street":"Černiševskog", "lat":44.6574262, "lon":20.9215417, "length": 230}
+,
+  {"street":"Dalmatinska", "lat":44.6510724, "lon":20.8836519, "length": 520}
+,
+  {"street":"Danila Kiša", "lat":44.6414063, "lon":20.9101469, "length": 185}
+,
+  {"street":"Danila Lazovića", "lat":44.6337641, "lon":20.9160447, "length": 240}
+,
+  {"street":"Darinke Radović", "lat":44.6522426, "lon":20.9396130, "length": 195}
+,
+  {"street":"Dečanska", "lat":44.6360565, "lon":20.9531422, "length": 120}
+,
+  {"street":"Deli Jovana", "lat":44.6468805, "lon":20.9385112, "length": 220}
+,
+  {"street":"Deliblatska", "lat":44.6687156, "lon":20.9378471, "length": 280}
+,
+  {"street":"Deligradska", "lat":44.6528614, "lon":20.9384109, "length": 340}
+,
+  {"street":"Desanke Maksimović", "lat":44.6397802, "lon":20.9409849, "length": 265}
+,
+  {"street":"Despota Đurđa", "lat":44.6667618, "lon":20.9223323, "length": 450}
+,
+  {"street":"Despota Grgura", "lat":44.6666199, "lon":20.9264769, "length": 185}
+,
+  {"street":"Despota Stefana", "lat":44.66661194115417, "lon":20.92624211535858, "length": 380}
+,
+  {"street":"Devet Jugovića", "lat":44.6479161, "lon":20.9187562, "length": 290}
+,
+  {"street":"Dimitrija Davidovića", "lat":44.6626995, "lon":20.9298526, "length": 420}
+,
+  {"street":"Dimitrija Tucovića", "lat":44.6508863, "lon":20.9178437, "length": 350}
+,
+  {"street":"Dinarska", "lat":44.6509006, "lon":20.9390928, "length": 275}
+,
+  {"street":"Dine Mančića", "lat":44.6645515, "lon":20.9299256, "length": 195}
+,
+  {"street":"Diznijeva", "lat":44.6485619, "lon":20.9231311, "length": 165}
+,
+  {"street":"Dmitra Jakšića", "lat":44.6469591, "lon":20.9045145, "length": 240}
+,
+  {"street":"Dobojska", "lat":44.6601644, "lon":20.9323808, "length": 310}
+,
+  {"street":"Dobrotvora Banića", "lat":44.6551690, "lon":20.9397949, "length": 225}
+,
+  {"street":"Dobrotvorska", "lat":44.6455755, "lon":20.9011668, "length": 180}
+,
+  {"street":"Dojranska", "lat":44.6496461, "lon":20.9399929, "length": 210}
+,
+  {"street":"Donska", "lat":44.6433485, "lon":20.9244918, "length": 195}
+,
+  {"street":"Dositeja Obradovića", "lat":44.6458783, "lon":20.9414174, "length": 380}
+,
+  {"street":"Dostojevskog", "lat":44.6495943, "lon":20.9396080, "length": 255}
+,
+  {"street":"Dr Arčibalda Rajsa", "lat":44.6495268, "lon":20.9117524, "length": 290}
+,
+  {"street":"Dr Jovana Cvijića", "lat":44.6617477, "lon":20.9278073, "length": 320}
+,
+  {"street":"Dr Ljube Petrovića", "lat":44.6529384, "lon":20.9370753, "length": 185}
+,
+  {"street":"Dr Miladina Milića", "lat":44.6649305, "lon":20.9197153, "length": 210}
+,
+  {"street":"Dr Miškovića", "lat":44.6586402, "lon":20.9389342, "length": 245}
+,
+  {"street":"Dragana Komarice", "lat":44.6501906, "lon":20.8983045, "length": 175}
+,
+  {"street":"Dragiše Lazarevića", "lat":44.6527538, "lon":20.9149302, "length": 310}
+,
+  {"street":"Dragiše Mišovića", "lat":44.6334645, "lon":20.9562389, "length": 265}
+,
+  {"street":"Dragoljuba Pajića", "lat":44.6449609, "lon":20.9416689, "length": 195}
+,
+  {"street":"Dragoljuba Stoiljkovića", "lat":44.6576388, "lon":20.9314366, "length": 230}
+,
+  {"street":"Dravska", "lat":44.6434930, "lon":20.9479539, "length": 340}
+,
+  {"street":"Drenička", "lat":44.6351048, "lon":20.9470221, "length": 80}
+,
+  {"street":"Drinska", "lat":44.6456663, "lon":20.9471579, "length": 420}
+,
+  {"street":"Drvarska", "lat":44.6592786, "lon":20.8951551, "length": 285}
+,
+  {"street":"Držićeva", "lat":44.6477612, "lon":20.9370300, "length": 210}
+,
+  {"street":"Dunavska", "lat":44.6626293, "lon":20.9083774, "length": 1250}
+,
+  {"street":"Durmitorska", "lat":44.6485620, "lon":20.9421506, "length": 310}
+,
+  {"street":"Dušana Bucalovića", "lat":44.6570541, "lon":20.9304485, "length": 195}
+,
+  {"street":"Dušana Mugoše", "lat":44.6379710, "lon":20.9505319, "length": 100}
+,
+  {"street":"Duška Radovića", "lat":44.6459421, "lon":20.9219983, "length": 220}
+,
+  {"street":"Duvanište", "lat":44.6353663, "lon":20.9112980, "length": 380}
+,
+  {"street":"Đerdapska", "lat":44.6509924, "lon":20.9452590, "length": 450}
+,
+  {"street":"Đorđa Pavlovića", "lat":44.6561379, "lon":20.9300379, "length": 265}
+,
+  {"street":"Đurđevdanska", "lat":44.6303025, "lon":20.9599423, "length": 310}
+,
+  {"street":"Đure Đakovića", "lat":44.6358735, "lon":20.9545182, "length": 240}
+,
+  {"street":"Đure Daničića", "lat":44.6593666, "lon":20.9321724, "length": 285}
+,
+  {"street":"Đure Jakšića", "lat":44.6652863, "lon":20.9244115, "length": 320}
+,
+  {"street":"Đure Pucara", "lat":44.6316021, "lon":20.9594827, "length": 195}
+,
+  {"street":"Đure Salaja", "lat":44.6698783, "lon":20.9367004, "length": 350}
+,
+  {"street":"Đure Strugara", "lat":44.6728172, "lon":20.9332073, "length": 420}
+,
+  {"street":"Edisonova", "lat":44.6320206, "lon":20.9547034, "length": 210}
+,
+  {"street":"Filipa Kljajića", "lat":44.6552988, "lon":20.9356820, "length": 295}
+,
+  {"street":"Filipa Višnjića", "lat":44.6648077, "lon":20.9193264, "length": 380}
+,
+  {"street":"Fočanska", "lat":44.6557123, "lon":20.9096109, "length": 265}
+,
+  {"street":"Franje Kluza", "lat":44.6364623, "lon":20.9600543, "length": 750}
+,
+  {"street":"Fruškogorska", "lat":44.6581364, "lon":20.8889126, "length": 420}
+,
+  {"street":"Gagarinova", "lat":44.6355139, "lon":20.9497804, "length": 200}
+,
+  {"street":"Gaje Čupića", "lat":44.6494883, "lon":20.9537597, "length": 310}
+,
+  {"street":"Generala Petra Markovića", "lat":44.6403969, "lon":20.9096752, "length": 245}
+,
+  {"street":"Generala Ždanova", "lat":44.6459764, "lon":20.9340407, "length": 350}
+,
+  {"street":"Gnjilanska", "lat":44.6383329, "lon":20.9356181, "length": 195}
+,
+  {"street":"Goce Delčeva", "lat":44.6546161, "lon":20.9353814, "length": 280}
+,
+  {"street":"Godominska", "lat":44.6545976, "lon":20.9568038, "length": 680}
+,
+  {"street":"Gogoljeva", "lat":44.6530965, "lon":20.9407478, "length": 230}
+,
+  {"street":"Golijska", "lat":44.6355856, "lon":20.9475493, "length": 175}
+,
+  {"street":"Golubačka", "lat":44.6540203, "lon":20.8821048, "length": 390}
+,
+  {"street":"Goranska", "lat":44.6594935, "lon":20.8860227, "length": 6300}
+,
+  {"street":"Gorička", "lat":44.6545737, "lon":20.9019733, "length": 265}
+,
+  {"street":"Gračanička", "lat":44.6453830, "lon":20.9437401, "length": 210}
+,
+  {"street":"Grčića Milenka", "lat":44.6340237, "lon":20.9598016, "length": 550}
+,
+  {"street":"Grčka", "lat":44.6311749, "lon":20.9535866, "length": 340}
+,
+  {"street":"Gročanska", "lat":44.6489203, "lon":20.8807333, "length": 520}
+,
+  {"street":"Gučevska", "lat":44.6563375, "lon":20.9255166, "length": 245}
+,
+  {"street":"Hajduk Stankova", "lat":44.6678110, "lon":20.9359075, "length": 380}
+,
+  {"street":"Hajduk Veljkova", "lat":44.6567779, "lon":20.9328961, "length": 450}
+,
+  {"street":"Hercegovačka", "lat":44.6570452, "lon":20.8826596, "length": 620}
+,
+  {"street":"Homerova", "lat":44.6290407, "lon":20.9086827, "length": 195}
+,
+  {"street":"Homoljska", "lat":44.6595010, "lon":20.9367502, "length": 280}
+,
+  {"street":"Husinskih rudara", "lat":44.6568907, "lon":20.8786448, "length": 410}
+,
+  {"street":"Ibarska", "lat":44.6441236, "lon":20.9261210, "length": 350}
+,
+  {"street":"Igmanska", "lat":44.6467399, "lon":20.9417266, "length": 220}
+,
+  {"street":"Ilije Milosavljevića Kolarca", "lat":44.6501846, "lon":20.9431160, "length": 310}
+,
+  {"street":"Ilindenska", "lat":44.6399798, "lon":20.9540412, "length": 265}
+,
+  {"street":"Industrijska", "lat":44.6668466, "lon":20.9456657, "length": 890}
+,
+  {"street":"Irene Zeković Mandel", "lat":44.6434174, "lon":20.9145637, "length": 175}
+,
+  {"street":"Isidore Sekulić", "lat":44.6533717, "lon":20.9185680, "length": 240}
+,
+  {"street":"Istarska", "lat":44.6594483, "lon":20.9093740, "length": 320}
+,
+  {"street":"Ivana Gorana Kovačića", "lat":44.6306057, "lon":20.9598337, "length": 285}
+,
+  {"street":"Ivana Gundulića", "lat":44.6604162, "lon":20.9341070, "length": 350}
+,
+  {"street":"Ivana Kosančića", "lat":44.6458348, "lon":20.9136594, "length": 210}
+,
+  {"street":"Ivana Milutinovića", "lat":44.6357824, "lon":20.9501996, "length": 230}
+,
+  {"street":"Ivana Sergejeviča Turgenjeva", "lat":44.6470979, "lon":20.9221827, "length": 195}
+,
+  {"street":"Ivangradska", "lat":44.6553941, "lon":20.8655927, "length": 380}
+,
+  {"street":"Ivankovačka", "lat":44.6295745, "lon":20.9056736, "length": 290}
+,
+  {"street":"Ive Andrića", "lat":44.6579377, "lon":20.9118531, "length": 420}
+,
+  {"street":"Ive Lole Ribara", "lat":44.6456261, "lon":20.9457073, "length": 580}
+,
+  {"street":"Ivice Serafinovića Civija", "lat":44.6545615, "lon":20.9295514, "length": 175}
+,
+  {"street":"Izletnička", "lat":44.6619079, "lon":20.9122220, "length": 310}
+,
+  {"street":"Izvorska", "lat":44.6301827, "lon":20.9518853, "length": 240}
+,
+  {"street":"Jablanička", "lat":44.6554530, "lon":20.9312406, "length": 285}
+,
+  {"street":"Jablanova", "lat":44.6469934, "lon":20.9057271, "length": 195}
+,
+  {"street":"Jadranska", "lat":44.6573868, "lon":20.9356173, "length": 350}
+,
+  {"street":"Jagodinska", "lat":44.6406160, "lon":20.9336422, "length": 265}
+,
+  {"street":"Jakova Ignjatovića", "lat":44.6569715, "lon":20.9296015, "length": 220}
+,
+  {"street":"Janka Đurđevića", "lat":44.6438386, "lon":20.9326444, "length": 185}
+,
+  {"street":"Janka Veselinovića", "lat":44.6421618, "lon":20.9239946, "length": 310}
+,
+  {"street":"Janković Stojana", "lat":44.6428301, "lon":20.9132823, "length": 245}
+,
+  {"street":"Jasenička", "lat":44.6609391, "lon":20.9323451, "length": 390}
+,
+  {"street":"Jasenova", "lat":44.6451146, "lon":20.8998957, "length": 175}
+,
+  {"street":"Jastrebačka", "lat":44.6519377, "lon":20.9411464, "length": 280}
+,
+  {"street":"Jefimijina", "lat":44.6415421, "lon":20.9384545, "length": 210}
+,
+  {"street":"Jela", "lat":44.6469256, "lon":20.9180468, "length": 155}
+,
+  {"street":"Jelisavete Pešić", "lat":44.6558341, "lon":20.9216969, "length": 195}
+,
+  {"street":"Jerinina", "lat":44.6294100, "lon":20.9613188, "length": 320}
+,
+  {"street":"Jesenjinova", "lat":44.6350005, "lon":20.9563210, "length": 185}
+,
+  {"street":"Jezavska", "lat":44.6536898, "lon":20.9438735, "length": 290}
+,
+  {"street":"Joakima Vujića", "lat":44.6624604, "lon":20.9218196, "length": 350}
+,
+  {"street":"Josifa Faila", "lat":44.646444777915214, "lon":20.91550784923335, "length": 220}
+,
+  {"street":"Josifa Pančića", "lat":44.6445990, "lon":20.9469741, "length": 310}
+,
+  {"street":"Josipa Ivankovića Joce", "lat":44.6581120, "lon":20.9312562, "length": 265}
+,
+  {"street":"Jova", "lat":44.6375910, "lon":20.9133424, "length": 145}
+,
+  {"street":"Jovana Dilbera", "lat":44.6440803, "lon":20.9474046, "length": 195}
+,
+  {"street":"Jovana Janićijevića", "lat":44.6326452, "lon":20.9551887, "length": 240}
+,
+  {"street":"Jovana Kodžasa", "lat":44.6534096, "lon":20.9056139, "length": 280}
+,
+  {"street":"Jovana Krajišnika", "lat":44.6607114, "lon":20.9290140, "length": 320}
+,
+  {"street":"Jovana Kursule", "lat":44.6459427, "lon":20.9041203, "length": 185}
+,
+  {"street":"Jovana Popovića", "lat":44.6466040, "lon":20.9390373, "length": 210}
+,
+  {"street":"Jovana Rančića", "lat":44.6532101, "lon":20.9227992, "length": 295}
+,
+  {"street":"Jovana Raškovića", "lat":44.6483705, "lon":20.9378684, "length": 175}
+,
+  {"street":"Jovana Valente", "lat":44.6464707, "lon":20.9114529, "length": 230}
+,
+  {"street":"Jovanče Spasića", "lat":44.6513088, "lon":20.9243003, "length": 265}
+,
+  {"street":"Jozefa Šulca", "lat":44.6430823, "lon":20.9124853, "length": 195}
+,
+  {"street":"Jug Bogdanova", "lat":44.6601016, "lon":20.9208281, "length": 350}
+,
+  {"street":"Kablarska", "lat":44.6563789, "lon":20.9389212, "length": 280}
+,
+  {"street":"Kajmakčalanska", "lat":44.6524732, "lon":20.9169044, "length": 310}
+,
+  {"street":"Kalenićka", "lat":44.6403472, "lon":20.9181203, "length": 185}
+,
+  {"street":"Kamenička", "lat":44.6434173, "lon":20.9318582, "length": 220}
+,
+  {"street":"Karađorđeva", "lat":44.6643213, "lon":20.9173271, "length": 950}
+,
+  {"street":"Karađorđevo brdo", "lat":44.6620093, "lon":20.9194691, "length": 380}
+,
+  {"street":"Karla Marksa", "lat":44.6350588, "lon":20.9512242, "length": 1200}
+,
+  {"street":"Katarine Ivanović", "lat":44.6435038, "lon":20.9548024, "length": 195}
+,
+  {"street":"Kestena", "lat":44.6362305, "lon":20.9110759, "length": 165}
+,
+  {"street":"Klare Cetkin", "lat":44.6384111, "lon":20.9416433, "length": 240}
+,
+  {"street":"Kneginje Ljubice Obrenović", "lat":44.6367776, "lon":20.9382168, "length": 290}
+,
+  {"street":"Kneza Kuzmana Marića", "lat":44.6518394, "lon":20.9446482, "length": 210}
+,
+  {"street":"Kneza Mihaila", "lat":44.6613841, "lon":20.9251972, "length": 1000}
+,
+  {"street":"Kneza Pavla", "lat":44.6348493, "lon":20.9125191, "length": 320}
+,
+  {"street":"Kninska", "lat":44.6453674, "lon":20.9105354, "length": 280}
+,
+  {"street":"Koče Kapetana", "lat":44.6495274, "lon":20.9431322, "length": 195}
+,
+  {"street":"Kolarska", "lat":44.6341757, "lon":20.9126178, "length": 350}
+,
+  {"street":"Kolašinska", "lat":44.6583517, "lon":20.8909794, "length": 265}
+,
+  {"street":"Kolonija Poljoprivredne škole", "lat":44.6423279, "lon":20.9510134, "length": 480}
+,
+  {"street":"Kolubarska", "lat":44.6529577, "lon":20.9375419, "length": 380}
+,
+  {"street":"Kopaonička", "lat":44.6513369, "lon":20.9412028, "length": 310}
+,
+  {"street":"Kordunska", "lat":44.6433362, "lon":20.9303035, "length": 220}
+,
+  {"street":"Kornelija Stankovića", "lat":44.6449433, "lon":20.9544829, "length": 285}
+,
+  {"street":"Kosmajska", "lat":44.6596574, "lon":20.9214499, "length": 420}
+,
+  {"street":"Kosmajskih partizana", "lat":44.6343006, "lon":20.9567007, "length": 350}
+,
+  {"street":"Kosovke devojke", "lat":44.6510588, "lon":20.9106927, "length": 195}
+,
+  {"street":"Kosovska", "lat":44.6574507, "lon":20.9279499, "length": 480}
+,
+  {"street":"Kosovskih junaka", "lat":44.6554693, "lon":20.9255647, "length": 290}
+,
+  {"street":"Koste Abraševića", "lat":44.6517520, "lon":20.9311369, "length": 265}
+,
+  {"street":"Koste Manojlovića", "lat":44.6582229, "lon":20.8995009, "length": 210}
+,
+  {"street":"Koste Naumovića", "lat":44.6567154, "lon":20.9199239, "length": 310}
+,
+  {"street":"Koste Racina", "lat":44.6471067, "lon":20.9368378, "length": 185}
+,
+  {"street":"Koste Vojinovića", "lat":44.6636570, "lon":20.9264355, "length": 240}
+,
+  {"street":"Kotorska", "lat":44.6293108, "lon":20.9529188, "length": 380}
+,
+  {"street":"Kovinska", "lat":44.6342625, "lon":20.9626600, "length": 520}
+,
+  {"street":"Kovinski put", "lat":44.6801798, "lon":20.9672340, "length": 2800}
+,
+  {"street":"Kozaračka", "lat":44.6499431, "lon":20.9409910, "length": 280}
+,
+  {"street":"Kragujevačka", "lat":44.6491417, "lon":20.9364577, "length": 320}
+,
+  {"street":"Krajiških brigada", "lat":44.6515845, "lon":20.9301470, "length": 380}
+,
+  {"street":"Kralja Milana Obrenovića", "lat":44.6372968, "lon":20.9385947, "length": 450}
+,
+  {"street":"Kralja Milutina", "lat":44.6667050, "lon":20.9234256, "length": 280}
+,
+  {"street":"Kralja Petra I", "lat":44.6658946, "lon":20.9238995, "length": 850}
+,
+  {"street":"Kraljevačka", "lat":44.6471737, "lon":20.9407757, "length": 290}
+,
+  {"street":"Kraljevića Marka", "lat":44.6574364, "lon":20.9379175, "length": 320}
+,
+  {"street":"Kraljice Natalije Obrenović", "lat":44.6419753, "lon":20.9410787, "length": 380}
+,
+  {"street":"Krfska", "lat":44.6498567, "lon":20.9367761, "length": 240}
+,
+  {"street":"Krunska", "lat":44.6388179, "lon":20.9391998, "length": 260}
+,
+  {"street":"Krupanjska", "lat":44.6555962, "lon":20.8710404, "length": 310}
+,
+  {"street":"Kruševska", "lat":44.6578216, "lon":20.8894773, "length": 340}
+,
+  {"street":"Kumanovska", "lat":44.6516389, "lon":20.9142936, "length": 420}
+,
+  {"street":"Ladna voda", "lat":44.6589865, "lon":20.9270154, "length": 180}
+,
+  {"street":"Lazara Mutapa", "lat":44.6465982, "lon":20.9441797, "length": 220}
+,
+  {"street":"Lazarička", "lat":44.6365304, "lon":20.9562558, "length": 250}
+,
+  {"street":"Laze Kostića", "lat":44.6548851, "lon":20.9283597, "length": 350}
+,
+  {"street":"Laze Lazarevića", "lat":44.6554507, "lon":20.9249725, "length": 280}
+,
+  {"street":"Leonarda Kosovića", "lat":44.6533319, "lon":20.9198693, "length": 190}
+,
+  {"street":"Lepenička", "lat":44.6294133, "lon":20.9119951, "length": 260}
+,
+  {"street":"Lička", "lat":44.65696413450848, "lon":20.896849039185334, "length": 380}
+,
+  {"street":"Limska", "lat":44.6571520, "lon":20.8884182, "length": 290}
+,
+  {"street":"Lipljanska", "lat":44.6542189, "lon":20.8682778, "length": 320}
+,
+  {"street":"Lipska", "lat":44.6329544, "lon":20.9674292, "length": 270}
+,
+  {"street":"Livadska", "lat":44.6681072, "lon":20.9369903, "length": 240}
+,
+  {"street":"Ljube Nenadovića", "lat":44.6558155, "lon":20.9242130, "length": 200}
+,
+  {"street":"Ljubice Pavlović", "lat":44.6516623, "lon":20.9451264, "length": 180}
+,
+  {"street":"Ljubičevska", "lat":44.6405486, "lon":20.9351168, "length": 310}
+,
+  {"street":"Ljubićka", "lat":44.6594240, "lon":20.9275685, "length": 260}
+,
+  {"street":"Ljubivoja Gajića", "lat":44.6543521, "lon":20.9369305, "length": 170}
+,
+  {"street":"Ljubivoja Jovanovića Luneta", "lat":44.6429839, "lon":20.9241150, "length": 220}
+,
+  {"street":"Ljubomira Vidakovića", "lat":44.6510024, "lon":20.9248238, "length": 190}
+,
+  {"street":"Ljudevita Gaja", "lat":44.6549612, "lon":20.9349243, "length": 240}
+,
+  {"street":"Ljudine Bogosava", "lat":44.6479253, "lon":20.9079780, "length": 160}
+,
+  {"street":"Lovačka", "lat":44.6662281, "lon":20.9351378, "length": 280}
+,
+  {"street":"Lovćenska", "lat":44.6614166, "lon":20.9364930, "length": 350}
+,
+  {"street":"Loznička", "lat":44.6361353, "lon":20.9163459, "length": 290}
+,
+  {"street":"Lukijana Mušickog", "lat":44.6559245, "lon":20.9235443, "length": 210}
+,
+  {"street":"Mačvanska", "lat":44.6500413, "lon":20.9063907, "length": 380}
+,
+  {"street":"Majakovskog", "lat":44.6428820, "lon":20.9330817, "length": 270}
+,
+  {"street":"Majdanska", "lat":44.6627748, "lon":20.9252702, "length": 310}
+,
+  {"street":"Majevička", "lat":44.6531138, "lon":20.9394030, "length": 290}
+,
+  {"street":"Majke Jevrosime", "lat":44.6485606, "lon":20.9190254, "length": 240}
+,
+  {"street":"Majke Jugovića", "lat":44.6603218, "lon":20.9194090, "length": 280}
+,
+  {"street":"Majora Gavrilovića", "lat":44.6446597, "lon":20.9120193, "length": 320}
+,
+  {"street":"Majora Tepića", "lat":44.6388511, "lon":20.9266562, "length": 280}
+,
+  {"street":"Makedonska", "lat":44.6502260, "lon":20.9144053, "length": 420}
+,
+  {"street":"Maksima Gorkog", "lat":44.6550533, "lon":20.9379554, "length": 350}
+,
+  {"street":"Marička", "lat":44.6453991, "lon":20.9231058, "length": 260}
+,
+  {"street":"Marije Kiri", "lat":44.6519542, "lon":20.9180533, "length": 190}
+,
+  {"street":"Marka Miljanova", "lat":44.6336169, "lon":20.9556955, "length": 240}
+,
+  {"street":"Marka Oreškovića", "lat":44.6418212, "lon":20.9237114, "length": 200}
+,
+  {"street":"Maršala Birjuzova", "lat":44.6469354, "lon":20.9347212, "length": 280}
+,
+  {"street":"Maršala Tolbuhina", "lat":44.6463713, "lon":20.9346226, "length": 320}
+,
+  {"street":"Masarikova", "lat":44.6653900, "lon":20.9236389, "length": 380}
+,
+  {"street":"Meše Selimovića", "lat":44.6404879, "lon":20.9130339, "length": 290}
+,
+  {"street":"Meštrovićeva", "lat":44.6495450, "lon":20.9214250, "length": 260}
+,
+  {"street":"Metalurška", "lat":44.6410607, "lon":20.9228395, "length": 480}
+,
+  {"street":"Metohijska", "lat":44.6364854, "lon":20.9538951, "length": 140}
+,
+  {"street":"Mihaila Šolohova", "lat":44.6434292, "lon":20.9352927, "length": 240}
+,
+  {"street":"Mihajla Avramovića", "lat":44.6475367, "lon":20.9151913, "length": 180}
+,
+  {"street":"Miholjska", "lat":44.6427398, "lon":20.9386310, "length": 220}
+,
+  {"street":"Mije Aleksića", "lat":44.6300693, "lon":20.9116621, "length": 210}
+,
+  {"street":"Mike Alasa", "lat":44.6518569, "lon":20.9242680, "length": 320}
+,
+  {"street":"Miladina Popovića", "lat":44.6374975, "lon":20.9542975, "length": 450}
+,
+  {"street":"Milana Blagojevića", "lat":44.6335439, "lon":20.9566190, "length": 280}
+,
+  {"street":"Milana Kršljanina", "lat":44.6504463, "lon":20.9067932, "length": 190}
+,
+  {"street":"Milana Pešića", "lat":44.6547891, "lon":20.9161543, "length": 240}
+,
+  {"street":"Milana Rakića", "lat":44.6554069, "lon":20.9373908, "length": 320}
+,
+  {"street":"Milene Pavlović Barili", "lat":44.6466118, "lon":20.9028022, "length": 260}
+,
+  {"street":"Milentija Popovića", "lat":44.6431719, "lon":20.9547259, "length": 350}
+,
+  {"street":"Mileševska", "lat":44.6405471, "lon":20.9265265, "length": 290}
+,
+  {"street":"Mileve Marić Ajnštajn", "lat":44.6447869, "lon":20.9227688, "length": 230}
+,
+  {"street":"Milice Stojadinović Srpkinje", "lat":44.6472501, "lon":20.9017813, "length": 180}
+,
+  {"street":"Milije Piroćanca", "lat":44.6436467, "lon":20.9475579, "length": 270}
+,
+  {"street":"Milivoja Stojkovića Miće", "lat":44.6559775, "lon":20.9300792, "length": 210}
+,
+  {"street":"Miloja Đaka", "lat":44.6573059, "lon":20.9307066, "length": 180}
+,
+  {"street":"Miloja Milojevića", "lat":44.6497973, "lon":20.9200504, "length": 220}
+,
+  {"street":"Miloša Crnjanskog", "lat":44.6332658, "lon":20.9156377, "length": 350}
+,
+  {"street":"Miloša Obilića", "lat":44.6540247, "lon":20.9295478, "length": 480}
+,
+  {"street":"Miloša Obrenovića", "lat":44.6387791, "lon":20.9173807, "length": 520}
+,
+  {"street":"Miloša Velikog", "lat":44.6643948, "lon":20.9306102, "length": 580}
+,
+  {"street":"Milosava Jelića", "lat":44.6404059, "lon":20.9540318, "length": 260}
+,
+  {"street":"Milovana Glišića", "lat":44.6480572, "lon":20.9440810, "length": 320}
+,
+  {"street":"Milovana Ilića Čiče", "lat":44.6335974, "lon":20.9494409, "length": 280}
+,
+  {"street":"Milunke Savić", "lat":44.6492459, "lon":20.9181905, "length": 240}
+,
+  {"street":"Milutina Bojića", "lat":44.6552915, "lon":20.9288196, "length": 290}
+,
+  {"street":"Milutina Dobrića", "lat":44.6362404, "lon":20.9665008, "length": 220}
+,
+  {"street":"Miodraga Bulatovića", "lat":44.6520579, "lon":20.9443154, "length": 260}
+,
+  {"street":"Miodraga Mihajlovića Kirinejca", "lat":44.6581851, "lon":20.9395893, "length": 190}
+,
+  {"street":"Mire Alečković", "lat":44.6346418, "lon":20.9136188, "length": 210}
+,
+  {"street":"Miročka", "lat":44.6419597, "lon":20.8985105, "length": 350}
+,
+  {"street":"Miroljuba Paunovića", "lat":44.6512437, "lon":20.9355661, "length": 180}
+,
+  {"street":"Miroslava Antića", "lat":44.6446802, "lon":20.9423120, "length": 240}
+,
+  {"street":"Mišarska", "lat":44.6437502, "lon":20.9254233, "length": 280}
+,
+  {"street":"Miše Anastasijevića", "lat":44.6424969, "lon":20.9243911, "length": 220}
+,
+  {"street":"Mite Cenića", "lat":44.6309438, "lon":20.9579443, "length": 600}
+,
+  {"street":"Mlavska", "lat":44.6482710, "lon":20.9410378, "length": 320}
+,
+  {"street":"Mocartova", "lat":44.6581313, "lon":20.8991585, "length": 280}
+,
+  {"street":"Mojkovačka", "lat":44.6580933, "lon":20.8899621, "length": 320}
+,
+  {"street":"Molijerova", "lat":44.6416862, "lon":20.9320154, "length": 240}
+,
+  {"street":"Mome Ardelića", "lat":44.6612657, "lon":20.9266976, "length": 190}
+,
+  {"street":"Moračka", "lat":44.6527493, "lon":20.8639993, "length": 380}
+,
+  {"street":"Moravska", "lat":44.6528923, "lon":20.9405615, "length": 420}
+,
+  {"street":"Mostarska", "lat":44.6533527, "lon":20.9207126, "length": 310}
+,
+  {"street":"Nade Dimić", "lat":44.6368974, "lon":20.9548427, "length": 230}
+,
+  {"street":"Nadežde Petrović", "lat":44.6509832, "lon":20.9405622, "length": 260}
+,
+  {"street":"Narodne volje", "lat":44.6569552, "lon":20.9299584, "length": 290}
+,
+  {"street":"Natalije Cvetković", "lat":44.6625543, "lon":20.9214384, "length": 210}
+,
+  {"street":"Nedeljka Divca", "lat":44.6576177, "lon":20.9144972, "length": 180}
+,
+  {"street":"Negotinska", "lat":44.6569846, "lon":20.8770938, "length": 350}
+,
+  {"street":"Neimarska", "lat":44.6454735, "lon":20.9006935, "length": 220}
+,
+  {"street":"Nevesinjska", "lat":44.6522262, "lon":20.8892723, "length": 280}
+,
+  {"street":"Nikole Kefala", "lat":44.6399857, "lon":20.9085364, "length": 240}
+,
+  {"street":"Nikole Milina", "lat":44.6502533, "lon":20.9380605, "length": 190}
+,
+  {"street":"Nikole Pašića", "lat":44.6500447, "lon":20.9152406, "length": 420}
+,
+  {"street":"Nikole Rodopa", "lat":44.6486457, "lon":20.9208368, "length": 210}
+,
+  {"street":"Nikole Tesle", "lat":44.6619461, "lon":20.9351627, "length": 650}
+,
+  {"street":"Nikšićka", "lat":44.6443609, "lon":20.9328862, "length": 340}
+,
+  {"street":"Niška", "lat":44.6531925, "lon":20.9362094, "length": 380}
+,
+  {"street":"Njegoševa", "lat":44.6648779, "lon":20.9276862, "length": 520}
+,
+  {"street":"Nosilaca Albanske spomenice", "lat":44.6627424, "lon":20.9307656, "length": 350}
+,
+  {"street":"Novobrdska", "lat":44.6386635, "lon":20.9420003, "length": 290}
+,
+  {"street":"Novosadska", "lat":44.6471227, "lon":20.9522015, "length": 450}
+,
+  {"street":"Obrenovačka", "lat":44.6305783, "lon":20.9075209, "length": 380}
+,
+  {"street":"Ognjena Price", "lat":44.6556911, "lon":20.9195298, "length": 260}
+,
+  {"street":"Omladinska", "lat":44.6668948, "lon":20.9273778, "length": 350}
+,
+  {"street":"Omladinskih brigada", "lat":44.6506249, "lon":20.9298577, "length": 480}
+,
+  {"street":"Oplenačka", "lat":44.6398926, "lon":20.9306663, "length": 280}
+,
+  {"street":"Oraške čete", "lat":44.6478510, "lon":20.9114392, "length": 210}
+,
+  {"street":"Oslobođenja", "lat":44.6495746, "lon":20.9202283, "length": 750}
+,
+  {"street":"Ostroška", "lat":44.6390997, "lon":20.9165654, "length": 260}
+,
+  {"street":"Ozrenska", "lat":44.6458145, "lon":20.9428026, "length": 320}
+,
+  {"street":"Paje Jovanovića", "lat":44.6559080, "lon":20.9394699, "length": 240}
+,
+  {"street":"Paje Smederevca", "lat":44.6573541, "lon":20.9403754, "length": 180}
+,
+  {"street":"Palićka", "lat":44.6460398, "lon":20.9234348, "length": 220}
+,
+  {"street":"Panonska", "lat":44.6623018, "lon":20.9097120, "length": 380}
+,
+  {"street":"Paraćinska", "lat":44.6417989, "lon":20.8979583, "length": 290}
+,
+  {"street":"Pariska", "lat":44.6483307, "lon":20.9133034, "length": 310}
+,
+  {"street":"Pariske komune", "lat":44.6469377, "lon":20.9446435, "length": 280}
+,
+  {"street":"Partizanska", "lat":44.6571472, "lon":20.9343710, "length": 520}
+,
+  {"street":"Pastirska", "lat":44.6522565, "lon":20.9004987, "length": 240}
+,
+  {"street":"Patrijarha Pavla", "lat":44.6352471, "lon":20.9175042, "length": 380}
+,
+  {"street":"Patrijarha Varnave", "lat":44.6523056, "lon":20.9110871, "length": 290}
+,
+  {"street":"Patrisa Lumumbe", "lat":44.6602487, "lon":20.9335079, "length": 260}
+,
+  {"street":"Pauna Jankovića", "lat":44.6583653, "lon":20.9377700, "length": 190}
+,
+  {"street":"Pavla Vuisića", "lat":44.646669424481715, "lon":20.92805965322387, "length": 220}
+,
+  {"street":"Pazinska", "lat":44.6526400, "lon":20.8848327, "length": 320}
+,
+  {"street":"Pčelarska", "lat":44.6505831, "lon":20.8989782, "length": 280}
+,
+  {"street":"Pećke patrijaršije", "lat":44.6493536, "lon":20.9089694, "length": 350}
+,
+  {"street":"Pere Todorovića", "lat":44.6483557, "lon":20.9416299, "length": 240}
+,
+  {"street":"Peščarska", "lat":44.6684443, "lon":20.9373324, "length": 210}
+,
+  {"street":"Petra Bojovića", "lat":44.6418570, "lon":20.9111898, "length": 280}
+,
+  {"street":"Petra Božovića", "lat":44.6420070, "lon":20.9309318, "length": 220}
+,
+  {"street":"Petra Dobrovića", "lat":44.6444685, "lon":20.9218923, "length": 190}
+,
+  {"street":"Petra Kočića", "lat":44.6463635, "lon":20.9366029, "length": 340}
+,
+  {"street":"Petra Maksimovića", "lat":44.6577983, "lon":20.9270124, "length": 260}
+,
+  {"street":"Petra Nešića", "lat":44.6387300, "lon":20.9301158, "length": 180}
+,
+  {"street":"Petra Spasojevića", "lat":44.6441553, "lon":20.9088203, "length": 240}
+,
+  {"street":"Petrijevska", "lat":44.6471869, "lon":20.9048033, "length": 5000}
+,
+  {"street":"Petrijevski potok", "lat":44.6587967, "lon":20.9190309, "length": 380}
+,
+  {"street":"Petrove gore", "lat":44.6426709, "lon":20.9303445, "length": 290}
+,
+  {"street":"Pionirska", "lat":44.6562617, "lon":20.8714620, "length": 320}
+,
+  {"street":"Pirotska", "lat":44.6538903, "lon":20.9377880, "length": 280}
+,
+  {"street":"Pivska", "lat":44.6586872, "lon":20.8747098, "length": 350}
+,
+  {"street":"Plitvička", "lat":44.6570917, "lon":20.9409847, "length": 260}
+,
+  {"street":"Pobede", "lat":44.6491714, "lon":20.9389968, "length": 380}
+,
+  {"street":"Podgorička", "lat":44.6389239, "lon":20.9560201, "length": 290}
+,
+  {"street":"Podunavska", "lat":44.6427714, "lon":20.9083392, "length": 420}
+,
+  {"street":"Pohorska", "lat":44.6599213, "lon":20.9075134, "length": 320}
+,
+  {"street":"Porodice Ugričić", "lat":44.6535329, "lon":20.9119802, "length": 180}
+,
+  {"street":"Požarevačka", "lat":44.6409014, "lon":20.9056035, "length": 380}
+,
+  {"street":"Praška", "lat":44.6543796, "lon":20.9356787, "length": 290}
+,
+  {"street":"Preradovićeva", "lat":44.6557146, "lon":20.9213300, "length": 260}
+,
+  {"street":"Prešernova", "lat":44.6519251, "lon":20.9228560, "length": 220}
+,
+  {"street":"Pribojska", "lat":44.6366121, "lon":20.9568568, "length": 310}
+,
+  {"street":"Prijedorska", "lat":44.6322550, "lon":20.9117389, "length": 280}
+,
+  {"street":"Prijepoljska", "lat":44.6587041, "lon":20.9270251, "length": 350}
+,
+  {"street":"Prilepska", "lat":44.6479475, "lon":20.9521627, "length": 290}
+,
+  {"street":"Prizrenska", "lat":44.6548816, "lon":20.8817703, "length": 380}
+,
+  {"street":"Prolećna", "lat":44.6453800, "lon":20.8979874, "length": 240}
+,
+  {"street":"Proleterska", "lat":44.6350320, "lon":20.9324080, "length": 420}
+,
+  {"street":"Proleterskih brigada", "lat":44.6573367, "lon":20.9258399, "length": 380}
+,
+  {"street":"Prote Mateje Nenadovića", "lat":44.6584061, "lon":20.9196955, "length": 320}
+,
+  {"street":"Pupinova", "lat":44.6433576, "lon":20.8972859, "length": 450}
+,
+  {"street":"Puškinova", "lat":44.6437634, "lon":20.9314217, "length": 340}
+,
+  {"street":"Račanska", "lat":44.6556278, "lon":20.8672385, "length": 380}
+,
+  {"street":"Radenka Savića", "lat":44.6397348, "lon":20.9258701, "length": 260}
+,
+  {"street":"Radivoja Lole Đukića", "lat":44.6380343, "lon":20.9166923, "length": 290}
+,
+  {"street":"Radnička", "lat":44.6611937, "lon":20.9163098, "length": 480}
+,
+  {"street":"Radoja Dakića", "lat":44.6369189, "lon":20.9507176, "length": 320}
+,
+  {"street":"Radoja Domanovića", "lat":44.6557254, "lon":20.9230184, "length": 350}
+,
+  {"street":"Radojka Kojadinovića", "lat":44.6399757, "lon":20.9216512, "length": 190}
+,
+  {"street":"Radosava Mirkovića", "lat":44.6630491, "lon":20.9279099, "length": 240}
+,
+  {"street":"Ramska", "lat":44.6623876, "lon":20.9090084, "length": 320}
+,
+  {"street":"Rasadnička", "lat":44.6559735, "lon":20.9120598, "length": 280}
+,
+  {"street":"Rasinska", "lat":44.6426582, "lon":20.9391839, "length": 350}
+,
+  {"street":"Raška", "lat":44.6339749, "lon":20.9138155, "length": 290}
+,
+  {"street":"Ratarska", "lat":44.6398964, "lon":20.9042177, "length": 350}
+,
+  {"street":"Ratnih vojnih invalida", "lat":44.6519871, "lon":20.9290745, "length": 420}
+,
+  {"street":"Ravanička", "lat":44.6444376, "lon":20.9138457, "length": 290}
+,
+  {"street":"Ravnog gaja", "lat":44.6635386, "lon":20.9209665, "length": 260}
+,
+  {"street":"Redutska", "lat":44.6617652, "lon":20.9225176, "length": 180}
+,
+  {"street":"Redutsko stepenište", "lat":44.6607632, "lon":20.9215560, "length": 80}
+,
+  {"street":"Resavska", "lat":44.6525362, "lon":20.9326638, "length": 380}
+,
+  {"street":"Revolucije", "lat":44.6316697, "lon":20.9125602, "length": 420}
+,
+  {"street":"Rimska", "lat":44.6451682, "lon":20.8977829, "length": 290}
+,
+  {"street":"Roberta Lajčaka", "lat":44.64914372569336, "lon":20.92915493945127, "length": 220}
+,
+  {"street":"Romanijska", "lat":44.6386272, "lon":20.9525464, "length": 350}
+,
+  {"street":"Rudarska", "lat":44.6439914, "lon":20.9376253, "length": 280}
+,
+  {"street":"Ruđera Boškovića", "lat":44.6548462, "lon":20.9258557, "length": 320}
+,
+  {"street":"Rudnička", "lat":44.6530359, "lon":20.8866087, "length": 350}
+,
+  {"street":"Ruska", "lat":44.6597883, "lon":20.9114776, "length": 380}
+,
+  {"street":"Ruzveltova", "lat":44.6596061, "lon":20.9173042, "length": 420}
+,
+  {"street":"Sandžačka", "lat":44.6357831, "lon":20.9522538, "length": 320}
+,
+  {"street":"Sarajevska", "lat":44.6489966, "lon":20.9206583, "length": 450}
+,
+  {"street":"Save Grujića", "lat":44.6582146, "lon":20.9299993, "length": 290}
+,
+  {"street":"Save Kovačevića", "lat":44.6567663, "lon":20.9238645, "length": 350}
+,
+  {"street":"Save Nemanjića", "lat":44.6648242, "lon":20.9289204, "length": 420}
+,
+  {"street":"Save Stefanovića", "lat":44.6496641, "lon":20.9166995, "length": 260}
+,
+  {"street":"Savska", "lat":44.6628238, "lon":20.9106316, "length": 480}
+,
+  {"street":"Segdina", "lat":44.6286881, "lon":20.9605630, "length": 190}
+,
+  {"street":"Sićevačka", "lat":44.6426291, "lon":20.9341281, "length": 280}
+,
+  {"street":"Sime Matavulja", "lat":44.6456190, "lon":20.9402826, "length": 320}
+,
+  {"street":"Sinđelićeva", "lat":44.6607200, "lon":20.9324951, "length": 450}
+,
+  {"street":"Sitnička", "lat":44.6325477, "lon":20.9644692, "length": 260}
+,
+  {"street":"Sjenička", "lat":44.6574435, "lon":20.8781784, "length": 350}
+,
+  {"street":"Skadarska", "lat":44.6487156, "lon":20.9075736, "length": 380}
+,
+  {"street":"Skendera Kulenovića", "lat":44.6423245, "lon":20.9288438, "length": 260}
+,
+  {"street":"Skerlićeva", "lat":44.6565573, "lon":20.9203454, "length": 320}
+,
+  {"street":"Skojevska", "lat":44.6507416, "lon":20.9203960, "length": 290}
+,
+  {"street":"Skopljanska", "lat":44.6481434, "lon":20.9535190, "length": 350}
+,
+  {"street":"Slavonska", "lat":44.6381560, "lon":20.9499632, "length": 1400}
+,
+  {"street":"Slobodana Penezića", "lat":44.6467896, "lon":20.9453480, "length": 280}
+,
+  {"street":"Slobode", "lat":44.6640862, "lon":20.9283898, "length": 420}
+,
+  {"street":"Slovenska", "lat":44.6632336, "lon":20.9209735, "length": 350}
+,
+  {"street":"Smederevska", "lat":44.6327673, "lon":20.8912117, "length": 850}
+,
+  {"street":"Sokolska", "lat":44.6406117, "lon":20.9274004, "length": 380}
+,
+  {"street":"Solunska", "lat":44.6481970, "lon":20.9228413, "length": 290}
+,
+  {"street":"Somborska", "lat":44.6330236, "lon":20.9122932, "length": 320}
+,
+  {"street":"Sopoćanska", "lat":44.6416824, "lon":20.9402555, "length": 260}
+,
+  {"street":"Spasenije Cane Babović", "lat":44.6466464, "lon":20.9461751, "length": 190}
+,
+  {"street":"Srbina", "lat":44.6617300, "lon":20.9239177, "length": 220}
+,
+  {"street":"Sremska", "lat":44.6577753, "lon":20.9339588, "length": 380}
+,
+  {"street":"Sretena Popovića", "lat":44.6423379, "lon":20.9127297, "length": 260}
+,
+  {"street":"Srpskog Sovjeta", "lat":44.6648045, "lon":20.9228134, "length": 320}
+,
+  {"street":"Staniše Pavića", "lat":44.6345663, "lon":20.9463350, "length": 290}
+,
+  {"street":"Stanislava Biničkog", "lat":44.6665992, "lon":20.9369250, "length": 220}
+,
+  {"street":"Stanka Ljubotine", "lat":44.6517935, "lon":20.9216136, "length": 260}
+,
+  {"street":"Starca Vujadina", "lat":44.6464084, "lon":20.9118594, "length": 1600}
+,
+  {"street":"Starine Novaka", "lat":44.6268705, "lon":20.9108845, "length": 700}
+,
+  {"street":"Stefana Domestika", "lat":44.6441997, "lon":20.9165388, "length": 280}
+,
+  {"street":"Stefana Nemanje", "lat":44.665696903234625, "lon":20.92202949451725, "length": 450}
+,
+  {"street":"Sterijina", "lat":44.6526681, "lon":20.9342692, "length": 380}
+,
+  {"street":"Stevana Ćukovića", "lat":44.6431497, "lon":20.9145379, "length": 240}
+,
+  {"street":"Stevana Filipovića", "lat":44.6349155, "lon":20.9560131, "length": 320}
+,
+  {"street":"Stevana Hristića", "lat":44.6682342, "lon":20.9339105, "length": 280}
+,
+  {"street":"Stevana Jakovljevića", "lat":44.6349561, "lon":20.9553146, "length": 190}
+,
+  {"street":"Stevana Mokranjca", "lat":44.6292392, "lon":20.9112489, "length": 350}
+,
+  {"street":"Stevana Sremca", "lat":44.6516825, "lon":20.9352197, "length": 420}
+,
+  {"street":"Stevana Visokog", "lat":44.6431064, "lon":20.9395401, "length": 290}
+,
+  {"street":"Stiška", "lat":44.6382534, "lon":20.9541323, "length": 260}
+,
+  {"street":"Strizovska", "lat":44.6323710, "lon":20.9477096, "length": 320}
+,
+  {"street":"Strumička", "lat":44.6375083, "lon":20.9504404, "length": 120}
+,
+  {"street":"Stubička", "lat":44.6573014, "lon":20.8987998, "length": 280}
+,
+  {"street":"Studenička", "lat":44.6436545, "lon":20.9269258, "length": 350}
+,
+  {"street":"Subotička", "lat":44.6478024, "lon":20.9528842, "length": 320}
+,
+  {"street":"Surčinska", "lat":44.6418353, "lon":20.9064210, "length": 290}
+,
+  {"street":"Suvoborska", "lat":44.6574495, "lon":20.8965203, "length": 380}
+,
+  {"street":"Svetog arhangela", "lat":44.6411534, "lon":20.9317796}
+,
+  {"street":"Svetog Nikole", "lat":44.6327469, "lon":20.9573583, "length": 320}
+,
+  {"street":"Svetog Stefana", "lat":44.6380163, "lon":20.9296252, "length": 280}
+,
+  {"street":"Svetomira Kostadinovića Stanka", "lat":44.6593840, "lon":20.9340165, "length": 190}
+,
+  {"street":"Svetomira Mladenovića", "lat":44.6557629, "lon":20.9307584, "length": 240}
+,
+  {"street":"Svetomira Nastasijevića", "lat":44.6559874, "lon":20.9077816, "length": 280}
+,
+  {"street":"Svetosavska", "lat":44.6302114, "lon":20.9602859, "length": 420}
+,
+  {"street":"Svetozara Markovića", "lat":44.6624302, "lon":20.9207649, "length": 350}
+,
+  {"street":"Svetozara Miletića", "lat":44.6574551, "lon":20.9245659, "length": 290}
+,
+  {"street":"Svetozara Popadića", "lat":44.6510974, "lon":20.9218011, "length": 220}
+,
+  {"street":"Svetozara Spasojevića", "lat":44.6315811, "lon":20.9062962, "length": 260}
+,
+  {"street":"Šabačka", "lat":44.6555964, "lon":20.8931777, "length": 380}
+,
+  {"street":"Šalinačka", "lat":44.7051248, "lon":20.9793312, "length": 4000}
+,
+  {"street":"Šalinačka jezera", "lat":44.6752835, "lon":20.9737669, "length": 1800}
+,
+  {"street":"Šarplaninska", "lat":44.6347154, "lon":20.9464087, "length": 80}
+,
+  {"street":"Šekspirova", "lat":44.6592934, "lon":20.8999110, "length": 280}
+,
+  {"street":"Šestoaprilska", "lat":44.6353777, "lon":20.9471741, "length": 350}
+,
+  {"street":"Šidska", "lat":44.6566176, "lon":20.8817011, "length": 320}
+,
+  {"street":"Šljiva", "lat":44.6367317, "lon":20.9119006, "length": 260}
+,
+  {"street":"Šolajina", "lat":44.6546490, "lon":20.9254581, "length": 290}
+,
+  {"street":"Šopenova", "lat":44.6582276, "lon":20.8985763, "length": 320}
+,
+  {"street":"Štipska", "lat":44.6568126, "lon":20.8667605, "length": 380}
+,
+  {"street":"Šumadijska", "lat":44.6395524, "lon":20.9357504, "length": 450}
+,
+  {"street":"Šumarička", "lat":44.6565831, "lon":20.8632789, "length": 420}
+,
+  {"street":"Takovska", "lat":44.6496247, "lon":20.9433143, "length": 380}
+,
+  {"street":"Tamiška", "lat":44.6527077, "lon":20.9403523, "length": 320}
+,
+  {"street":"Tanaska Rajića", "lat":44.6600126, "lon":20.9146230, "length": 290}
+,
+  {"street":"Tihomira Đorđevića", "lat":44.6320030, "lon":20.9593598, "length": 260}
+,
+  {"street":"Timočka", "lat":44.6555768, "lon":20.8924008, "length": 350}
+,
+  {"street":"Tina Ujevića", "lat":44.6536888, "lon":20.9216731, "length": 280}
+,
+  {"street":"Tolstojeva", "lat":44.6438324, "lon":20.9339652, "length": 320}
+,
+  {"street":"Toplice Milana", "lat":44.6377119, "lon":20.9293412, "length": 260}
+,
+  {"street":"Toplička", "lat":44.6507279, "lon":20.8858812, "length": 350}
+,
+  {"street":"Topolska", "lat":44.6489833, "lon":20.9426473, "length": 290}
+,
+  {"street":"Trebinjska", "lat":44.6506143, "lon":20.8830940, "length": 380}
+,
+  {"street":"Trg 5. juna", "lat":44.6673454, "lon":20.9283672, "length": 120}
+,
+  {"street":"Trg Karađorđev dud", "lat":44.6635279, "lon":20.9284729, "length": 80}
+,
+  {"street":"Trg Nikole Krge", "lat":44.6614424, "lon":20.9344095, "length": 100}
+,
+  {"street":"Trg republike", "lat":44.6652627, "lon":20.9270272, "length": 150}
+,
+  {"street":"Trifuna Đukića", "lat":44.6413754, "lon":20.9119283, "length": 240}
+,
+  {"street":"Triglavska", "lat":44.6530832, "lon":20.9354465, "length": 320}
+,
+  {"street":"Triše Kaclerovića", "lat":44.6572546, "lon":20.9197763, "length": 280}
+,
+  {"street":"Tuzlanska", "lat":44.6547792, "lon":20.8938682, "length": 350}
+,
+  {"street":"Uče Trifunovića", "lat":44.6516487, "lon":20.9296355, "length": 220}
+,
+  {"street":"Udarnička", "lat":44.6409597, "lon":20.9568050, "length": 290}
+,
+  {"street":"Udovički prokop", "lat":44.6515697, "lon":20.8728659, "length": 450}
+,
+  {"street":"Udovički put", "lat":44.6466713, "lon":20.8712678, "length": 1800}
+,
+  {"street":"Uralska", "lat":44.6479035, "lon":20.9423894, "length": 280}
+,
+  {"street":"Uroša Predića", "lat":44.6445354, "lon":20.9238312, "length": 240}
+,
+  {"street":"Uroševačka", "lat":44.6306944, "lon":20.9068732, "length": 350}
+,
+  {"street":"Uskočka", "lat":44.6456806, "lon":20.9430083, "length": 260}
+,
+  {"street":"Ustanička", "lat":44.6526784, "lon":20.9397940, "length": 420}
+,
+  {"street":"Užička", "lat":44.6500166, "lon":20.9192093, "length": 320}
+,
+  {"street":"Uzun Mirkova", "lat":44.6557153, "lon":20.9262254, "length": 280}
+,
+  {"street":"Valjevska", "lat":44.6413626, "lon":20.9296275, "length": 380}
+,
+  {"street":"Vardarska", "lat":44.6489375, "lon":20.9147421, "length": 350}
+,
+  {"street":"Varovnička", "lat":44.6483680, "lon":20.9438497, "length": 260}
+,
+  {"street":"Varšavska", "lat":44.6450154, "lon":20.9084340, "length": 420}
+,
+  {"street":"Vase Čarapića", "lat":44.6400655, "lon":20.9260373, "length": 280}
+,
+  {"street":"Vase Pelagića", "lat":44.6440059, "lon":20.9486361, "length": 350}
+,
+  {"street":"Vašingtonova", "lat":44.6502994, "lon":20.9246532, "length": 320}
+,
+  {"street":"Vatroslava Jagića", "lat":44.6333755, "lon":20.9131617, "length": 290}
+,
+  {"street":"Velebitska", "lat":44.6517499, "lon":20.9286375, "length": 350}
+,
+  {"street":"Veljka Dugoševića", "lat":44.6406105, "lon":20.9529898, "length": 260}
+,
+  {"street":"Veljka Petrovića", "lat":44.6488589, "lon":20.9409030, "length": 320}
+,
+  {"street":"Venčačka", "lat":44.6494354, "lon":20.9040799, "length": 280}
+,
+  {"street":"Veselina Masleše", "lat":44.6587136, "lon":20.8967444, "length": 350}
+,
+  {"street":"Vidovdanska", "lat":44.6435515, "lon":20.9248301, "length": 420}
+,
+  {"street":"Viktora Igoa", "lat":44.6498959, "lon":20.9233610, "length": 280}
+,
+  {"street":"Vile Ravijojle", "lat":44.6343664, "lon":20.9162852, "length": 320}
+,
+  {"street":"Vinarska", "lat":44.6385099, "lon":20.9299880, "length": 260}
+,
+  {"street":"Vinogradska", "lat":44.6385763, "lon":20.9342798, "length": 380}
+,
+  {"street":"Višegradska", "lat":44.6451277, "lon":20.8957964, "length": 350}
+,
+  {"street":"Viška", "lat":44.6624553, "lon":20.9255369, "length": 280}
+,
+  {"street":"Višnjička", "lat":44.6423864, "lon":20.9073354, "length": 290}
+,
+  {"street":"Visoki Dečani", "lat":44.6441170, "lon":20.9354899, "length": 320}
+,
+  {"street":"Vladana Desnice", "lat":44.6490746, "lon":20.9080739, "length": 260}
+,
+  {"street":"Vladimira Nazora", "lat":44.6584083, "lon":20.9031683, "length": 350}
+,
+  {"street":"Vladislava Petkovića Disa", "lat":44.6500898, "lon":20.9087709, "length": 290}
+,
+  {"street":"Vlatka Vukovića", "lat":44.6360980, "lon":20.9556410, "length": 260}
+,
+  {"street":"Voćarska", "lat":44.6420097, "lon":20.9518748, "length": 320}
+,
+  {"street":"Vojislava Đorđevića", "lat":44.6566080, "lon":20.9139108, "length": 240}
+,
+  {"street":"Vojislava Ilića", "lat":44.6513538, "lon":20.9390348, "length": 380}
+,
+  {"street":"Vojvođanska", "lat":44.6564266, "lon":20.8861165, "length": 420}
+,
+  {"street":"Vojvode Arambašića", "lat":44.6544326, "lon":20.9127225, "length": 350}
+,
+  {"street":"Vojvode Đuše", "lat":44.6639387, "lon":20.9268124, "length": 280}
+,
+  {"street":"Vojvode Glavaša", "lat":44.6653776, "lon":20.9201714, "length": 320}
+,
+  {"street":"Vojvode Milenka", "lat":44.6520367, "lon":20.9366053, "length": 290}
+,
+  {"street":"Vojvode Mišića", "lat":44.6666852, "lon":20.9244469, "length": 380}
+,
+  {"street":"Vojvode Mladena", "lat":44.6575240, "lon":20.9058659, "length": 450}
+,
+  {"street":"Vojvode Putnika", "lat":44.6634474, "lon":20.9328407, "length": 520}
+,
+  {"street":"Vojvode Sime", "lat":44.6659222, "lon":20.9282436, "length": 350}
+,
+  {"street":"Vojvode Stepe", "lat":44.6549742, "lon":20.9270796, "length": 420}
+,
+  {"street":"Vojvode Vuleta", "lat":44.6569717, "lon":20.9284333, "length": 290}
+,
+  {"street":"Vranjska", "lat":44.6384377, "lon":20.9549060, "length": 130}
+,
+  {"street":"Vršačka", "lat":44.6586764, "lon":20.9329532, "length": 350}
+,
+  {"street":"Vučačka", "lat":44.6411950, "lon":20.9306876, "length": 3600}
+,
+  {"street":"Vuka Karadžića", "lat":44.6654013, "lon":20.9307812, "length": 550}
+,
+  {"street":"Vuka Mandušića", "lat":44.6532200, "lon":20.9246711, "length": 280}
+,
+  {"street":"Vukovarska", "lat":44.6550666, "lon":20.8675255, "length": 420}
+,
+  {"street":"Zadrugarska", "lat":44.6562769, "lon":20.8832772, "length": 350}
+,
+  {"street":"Zaječarska", "lat":44.6383850, "lon":20.9019953, "length": 380}
+,
+  {"street":"Zeke Buljubaše", "lat":44.6408551, "lon":20.9091458, "length": 260}
+,
+  {"street":"Zelengorska", "lat":44.6531588, "lon":20.9342206, "length": 290}
+,
+  {"street":"Zemunska", "lat":44.6612688, "lon":20.9053087, "length": 420}
+,
+  {"street":"Zetska", "lat":44.6459491, "lon":20.9476004, "length": 350}
+,
+  {"street":"Zlatiborska", "lat":44.6422275, "lon":20.9336277, "length": 380}
+,
+  {"street":"Zlatke Kobal", "lat":44.6427219, "lon":20.8994287, "length": 220}
+,
+  {"street":"Zlatna", "lat":44.6511178, "lon":20.8995554, "length": 260}
+,
+  {"street":"Zlatno brdo", "lat":44.6516481, "lon":20.9033010, "length": 450}
+,
+  {"street":"Zmaj Jovina", "lat":44.6651294, "lon":20.9208896, "length": 380}
+,
+  {"street":"Zolina", "lat":44.6501557, "lon":20.9236631, "length": 280}
+,
+  {"street":"Zorgeova", "lat":44.6493402, "lon":20.9403705, "length": 320}
+,
+  {"street":"Zorke Radulović Vuke", "lat":44.6509158, "lon":20.9186772, "length": 240}
+,
+  {"street":"Zrenjaninska", "lat":44.6424272, "lon":20.9329959, "length": 350}
+,
+  {"street":"Zvečanska", "lat":44.6546818, "lon":20.9150056, "length": 380}
+,
+  {"street":"Žagubička", "lat":44.6358350, "lon":20.9477180, "length": 90}
+,
+  {"street":"Žarka Zrenjanina", "lat":44.6383857, "lon":20.953685, "length": 210}
+,
+  {"street":"Železnička", "lat":44.6583081, "lon":20.9385239, "length": 520}
+,
+  {"street":"Žička", "lat":44.6425732, "lon":20.9396871, "length": 280}
+,
+  {"street":"Žike Lazića", "lat":44.6318796, "lon":20.9139902, "length": 290}
+,
+  {"street":"Živana Atanackovića Ilije", "lat":44.6516740, "lon":20.9193799, "length": 220}
+,
+  {"street":"Živote Lukića", "lat":44.6405623, "lon":20.9451946, "length": 260}
+,
+  {"street":"Župska", "lat":44.6605356, "lon":20.9327617, "length": 320}
+]
+}
